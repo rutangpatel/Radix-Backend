@@ -1,4 +1,4 @@
-# radix-backend
+# radix
 
 ![License](https://img.shields.io/badge/license-Unlicense-green) ![Version](https://img.shields.io/badge/version-1.0.0-blue) ![Language](https://img.shields.io/badge/language-Python-yellow) ![Framework](https://img.shields.io/badge/framework-FastAPI-orange) ![GitHub](https://img.shields.io/badge/GitHub-rutangpatel/radix--backend-black?logo=github)
 
@@ -15,7 +15,7 @@
 - **👤 Author:** rutangpatel
 - **📦 Version:** 1.0.0
 - **📄 License:** Unlicense
-- **📂 Repository:** [https://github.com/rutangpatel/radix-backend](https://github.com/rutangpatel/radix-backend)
+- **📂 Repository:** [https://github.com/rutangpatel/radix](https://github.com/rutangpatel/radix-backend)
 - **🏷️ Keywords:** fastapi mongodb biometrics face-recognition deepface vector-search jwt p2p-payments python imagekit rate-limiting bcrypt anti-spoofing facenet512 retinaface atomic-transactions rollback-system rest-api oauth2
 
 ## Features
